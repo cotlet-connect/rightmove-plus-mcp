@@ -111,6 +111,64 @@ python3 rightmove_plus_agent.py tools     # list Cotlet.dev tools
 python3 rightmove_plus_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Rightmove Plus
+
+These are real jobs Rightmove Plus users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Rightmove Plus account.
+
+### Enquiries and replies
+
+#### Can AI answer new Rightmove Plus enquiries for my agency and draft a reply to each applicant?
+
+Yes. Rightmove Plus collects applicant enquiries in Enquiry Manager. With Cotlet, ChatGPT or Claude reads today's enquiries in your signed-in account, adds the property and what each applicant asked, and drafts a reply for each. Nothing is sent until you say yes.
+
+Ask your agent: "Show today's Rightmove enquiries with the property and what each applicant asked, and draft a reply to each. Send nothing yet."
+
+As an API endpoint: Yes. Save the enquiry read as an endpoint in Cotlet and call it every hour from n8n, Make, Zapier or a script to get new enquiries with a draft reply.
+
+### Leads and reports
+
+#### How many email and phone leads did each branch get from Rightmove Plus this week, and can I get that into a spreadsheet?
+
+Yes. Rightmove Plus shows the lead report with emails and calls on screen, and its feeds are only for listing upload. With Cotlet, your agent reads the report in your signed-in account, gives you the leads per branch for the week, lists the listings with none and fills a Google Sheet or a CSV.
+
+Ask your agent: "How many email and phone leads did each branch get from Rightmove this week, and which listings got none?"
+
+As an API endpoint: Yes. Save the report read as an endpoint in Cotlet that takes a period, and call it every Monday from n8n, Make or Zapier to update a sheet.
+
+#### How do I see my market share in Rightmove Plus and compare this month with last month?
+
+Yes. Rightmove Plus has Market Share Reports, which open inside the account. With Cotlet, ChatGPT or Claude pulls the report for your default patch in your signed-in account, reads this month and last month and gives you the change in a short table.
+
+Ask your agent: "Pull my market share report for my default patch and compare this month with last month."
+
+As an API endpoint: Yes. Save the read as an endpoint in Cotlet and call it on the first of each month from n8n, Make or a script to log the figures in a sheet.
+
+#### Is Rightmove Plus worth the fee? Can AI divide my Rightmove invoices by the leads each branch got?
+
+Partly. Rightmove Plus shows invoices and the lead report separately. With Cotlet, your agent reads this quarter's invoices and the leads per branch in your signed-in account and works out the cost per lead for each branch. The answer to worth it stays your call.
+
+Ask your agent: "Add up this quarter's Rightmove invoices and divide by the leads each branch got."
+
+As an API endpoint: Yes. Save the calculation as an endpoint in Cotlet and call it every quarter from n8n, Make or a script to send the table to your directors.
+
+### Listings and profile
+
+#### Can AI list my live Rightmove Plus listings that need better photos, a floorplan or a refresh?
+
+Yes. Rightmove Plus shows each listing with its photos, floorplan and performance. With Cotlet, ChatGPT or Claude goes through your live listings in your signed-in account and lists those with fewer than 10 photos, no floorplan or no views in 14 days. It only reads.
+
+Ask your agent: "List my live listings with fewer than 10 photos, no floorplan or no views in 14 days."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to email each branch its list.
+
+#### Can AI keep our Premium Agent Profile in Rightmove Plus current with the latest testimonials and about us text?
+
+Yes. Rightmove Plus lets you update your Premium Agent Profile under Branch Marketing. With Cotlet, your agent fills in the new testimonials and about us text from your own source in your signed-in account and shows you the change. Nothing changes until you say yes.
+
+Ask your agent: "Update our Premium Agent Profile with the latest testimonials and about us text. Show me the change before you save it."
+
+As an API endpoint: Yes. Save the profile update as an endpoint in Cotlet and call it monthly from n8n, Make or a script. It still waits for your OK.
+
 ## Questions from Rightmove Plus users
 
 **Does Rightmove Plus have an API?**
